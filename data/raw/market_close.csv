@@ -73551,5 +73551,13 @@ date,market,symbol,close,source
 2026-12-07,NIKKEI225,^N225,59623.35938,Yahoo Finance via yfinance
 2026-12-07,SP500,^GSPC,7222.540039,Yahoo Finance via yfinance
 2026-12-07,VIX,^VIX,23.26000023,Yahoo Finance via yfinance
-2026-12-08,HANGSENG,^HSI,22577.05078,Yahoo Finance via yfinance
+2026-12-08,DAX,^GDAXI,25758.99023,Yahoo Finance via yfinance
+2026-12-08,DOW,^DJI,50738.80078,Yahoo Finance via yfinance
+2026-12-08,FTSE100,^FTSE,10951.7002,Yahoo Finance via yfinance
+2026-12-08,HANGSENG,^HSI,22552.7793,Yahoo Finance via yfinance
+2026-12-08,NASDAQ,^IXIC,24026.10938,Yahoo Finance via yfinance
 2026-12-08,NIKKEI225,^N225,60012.32812,Yahoo Finance via yfinance
+2026-12-08,SP500,^GSPC,7257.080078,Yahoo Finance via yfinance
+2026-12-08,VIX,^VIX,21.82999992,Yahoo Finance via yfinance
+2026-12-09,HANGSENG,^HSI,22408.84961,Yahoo Finance via yfinance
+2026-12-09,NIKKEI225,^N225,59354.98828,Yahoo Finance via yfinance
