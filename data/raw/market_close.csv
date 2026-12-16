@@ -73597,3 +73597,8 @@ date,market,symbol,close,source
 2026-12-15,NASDAQ,^IXIC,23294.00586,Yahoo Finance via yfinance
 2026-12-15,SP500,^GSPC,6948.129883,Yahoo Finance via yfinance
 2026-12-15,VIX,^VIX,25.10000038,Yahoo Finance via yfinance
+2026-12-16,DAX,^GDAXI,24983.28906,Yahoo Finance via yfinance
+2026-12-16,FTSE100,^FTSE,10541.28027,Yahoo Finance via yfinance
+2026-12-16,HANGSENG,^HSI,21956.81055,Yahoo Finance via yfinance
+2026-12-16,NIKKEI225,^N225,58033.10938,Yahoo Finance via yfinance
+2026-12-16,VIX,^VIX,24.19000053,Yahoo Finance via yfinance
