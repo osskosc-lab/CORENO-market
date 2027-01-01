@@ -99,8 +99,8 @@
   },
   "locked_holdout": {
     "start": "2020-01-02",
-    "end": "2026-12-30",
-    "observations": 1758,
+    "end": "2026-12-31",
+    "observations": 1759,
     "events": 5,
     "captured_events": 2,
     "event_recall": 0.4,
@@ -109,16 +109,16 @@
     "unresolved_alert_episodes": 1,
     "true_alert_episodes": 2,
     "false_alarms": 5,
-    "false_alarms_per_year": 0.7150401331245106,
+    "false_alarms_per_year": 0.7147602739726027,
     "event_precision": 0.2857142857142857,
     "median_lead_rows": 21.0,
-    "auc": 0.6858764339879447,
-    "objective": 0.2730337884182696
+    "auc": 0.685525043840687,
+    "objective": 0.2730861836988837
   },
   "vix_baseline": {
-    "auc": 0.5309145926502041
+    "auc": 0.5308208531081954
   },
-  "auc_advantage_over_vix": 0.1549618413377406,
+  "auc_advantage_over_vix": 0.15470419073249164,
   "circular_shift_p_value": 0.07784431137724551,
   "confirmation_checks": {
     "minimum_holdout_events": true,
@@ -490,7 +490,7 @@
       "development_false_alarms_per_year": 1.0015700413356754
     }
   ],
-  "run_at_utc": "2026-12-31T02:45:35.387176+00:00",
+  "run_at_utc": "2027-01-01T02:45:36.372418+00:00",
   "data_start": "1990-01-02",
-  "data_end": "2026-12-30"
+  "data_end": "2026-12-31"
 }
