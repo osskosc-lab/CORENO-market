@@ -73681,6 +73681,6 @@ date,market,symbol,close,source
 2026-12-31,DOW,^DJI,49520.78125,Yahoo Finance via yfinance
 2026-12-31,FTSE100,^FTSE,10960.2998,Yahoo Finance via yfinance
 2026-12-31,HANGSENG,^HSI,22773.48047,Yahoo Finance via yfinance
-2026-12-31,NASDAQ,^IXIC,24493.16797,Yahoo Finance via yfinance
+2026-12-31,NASDAQ,^IXIC,24493.16992,Yahoo Finance via yfinance
 2026-12-31,SP500,^GSPC,7265.609863,Yahoo Finance via yfinance
 2026-12-31,VIX,^VIX,17.69000053,Yahoo Finance via yfinance
